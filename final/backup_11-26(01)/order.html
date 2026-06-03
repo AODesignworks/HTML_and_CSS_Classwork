@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title> Pizza Pros | Food and Events</title>
+        <meta name="description" content="Since 1985 Pizza Pros has served Kansas customers. Now with three locations, we offer catering, event space, and convenient dinig, we take pizza professionally">
+        <link rel="stylesheet" href="../final/styles/main.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&display=swap" rel="stylesheet">
+        <link rel="icon" href="/final/images/PizzaPros2Logo.png">
+        <link rel="stylesheet" href="final/styles/slicknav.css">
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="js/SlickNav-1.0.10/jquery.slicknav.js"></script>
+        <script type="text/javascript">
+            $(document).ready(function(){
+                $('#nav_menu').slicknav({prependto:"mobile_menu"});
+            });
+        </script>
+    </head>
+    <body>
+        <header>
+            <a href="index.html"> <img src="images/PizzaProLogo2.png" alt="Pizza Pros Logo" height= 150px ></a>
+            <div>
+                <a href="./cart.html" title="your order"> <img src="images/grocery-store.png" alt="cart"></a>
+                <div class="order_items" >
+                    <pre>Your Order:
+
+Pizza 1(1-topping)  $5.99
+Crust:
+thin
+Toppings:
+Pepperoni
+
+Pizza 2(1-topping)  $5.99
+Crust:
+thin
+Toppings:
+Sausage
+Mozzarella(extra)   $1.00
+Sauce(none)
+
+Total(pre-tax)      11.99 </pre>
+<button>Reset</button>
+<button onclick="window.location.href='cart.html'">Check Out</button>
+                </div>
+            </div>  
+            <nav id="mobile_menu"></nav>
+            <nav id="nav_menu">
+                <ul>
+                    <li><a href="./order.html">Order</a>
+                        <ul>
+                            <li><a href="./deals.html">Deals</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="./events/events.html">Events</a>
+                        <ul>
+                            <li><a href="./account.html#events">My Events</a></li>
+                            <li><a href="./events/book_events.html">Book Event</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="./info.html">Info</a>
+                        <ul>
+                            <li><a href="./nutrition.html">Nutrition</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="./account.html">Account</a></li>
+                </ul>
+            </nav>
+        </header>
+        <h2 class="pageTitle">Order Menu</h2>
+        <main>
+            <div id="accordion" class="orderHeader">
+                <h3><a href="#pizza">Pizza!</a></h3>
+                <div id="pizza"><form class="orderForm" id="orderPizza">
+                    <fieldset>
+                        <legend>Yes?</legend>
+                        <input type="radio" name="yes" id="y1" value="y1">
+                        <label for="y1">Yes!</label>
+                        <input type="radio" name="yes" id="y2" value="y2">
+                        <label for="y2">YES!!!!</label>
+                    </fieldset>
+                </form></div>
+
+                <h3><a href="#pasta">Pasta!</a></h3>
+                <div id="pasta"> pasta time</div>
+
+                <h3><a href="#sides">Sides!</a></h3>
+                <div id="sides"><form class="orderForm" id="orderPizza">
+                    <fieldset>
+                        <legend>Yes?</legend>
+                        <input type="radio" name="yesP" id="y1" value="y1">
+                        <label for="y1">Yes!</label>
+                        <input type="radio" name="yesP" id="y2" value="y2">
+                        <label for="y2">YES!!!!</label>
+                    </fieldset>
+                </form></div>
+
+                <h3><a href="#beverages">Beverages!</a></h3>
+                <div id="beverages"> pasta time</div>
+            </div>
+        </main>
+        <footer><p>Pizza Pros Inc. Coplyright 2015</p></footer>
+    </body>
+</html>

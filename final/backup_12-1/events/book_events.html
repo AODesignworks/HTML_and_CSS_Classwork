@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title> Pizza Pros | Food and Events</title>
+        <meta name="description" content="Since 1985 Pizza Pros has served Kansas customers. Now with three locations, we offer catering, event space, and convenient dinig, we take pizza professionally">
+        <link rel="stylesheet" href="../styles/main.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&display=swap" rel="stylesheet">
+        <link rel="icon" href="/final/images/PizzaPros2Logo.png">
+        <link rel="stylesheet" href="final/styles/slicknav.css">
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="js/SlickNav-1.0.10/jquery.slicknav.js"></script>
+        <script type="text/javascript">
+            $(document).ready(function(){
+                $('#nav_menu').slicknav({prependto:"mobile_menu"});
+            });
+        </script>
+    </head>
+    <body>
+        <header>
+            <a href="../index.html"> <img src="../images/PizzaProLogo2.png" alt="Pizza Pros Logo" height= 150px ></a>
+            <div>
+                <a href="../cart.html" title="your order"> <img src="../images/grocery-store.png" alt="cart"></a>
+                <div class="order_items" >
+                    <pre>Your Order:
+
+Pizza 1(1-topping)  $5.99
+Crust:
+thin
+Toppings:
+Pepperoni
+
+Pizza 2(1-topping)  $5.99
+Crust:
+thin
+Toppings:
+Sausage
+Mozzarella(extra)   $1.00
+Sauce(none)
+
+Total(pre-tax)      11.99 </pre>
+<button>Reset</button>
+<button onclick="window.location.href='cart.html'">Check Out</button>
+                </div>
+            </div>  
+            <nav id="mobile_menu"></nav>
+            <nav id="nav_menu">
+                <ul>
+                    <li><a href="../order.html">Order</a>
+                        <ul>
+                            <li><a href="../deals.html">Deals</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../events/events.html">Events</a>
+                        <ul>
+                            <li><a href="../account.html#events">My Events</a></li>
+                            <li><a href="../events/book_events.html">Book Event</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../info.html">Info</a>
+                        <ul>
+                            <li><a href="../nutrition.html">Nutrition</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../account.html">Account</a>
+                    </li>
+                </ul></nav>
+        </header>
+        <h2 class="pageTitle">Book Events</h2>
+        <main>
+            <form id="Event_Form" action="sendmail.php" method="post">
+                <p>Pizza Pros is committed to providing an amazing experience for whatever event you’re having. From birthdays to concerts, we strive to make your event a success.<br><br>
+
+                    Below you will find the request form for events registration. Please fill it out with all relevant information. The more details you can provide, the smoother every step of your event will be. We cannot guarantee that we will be able to accommodate your request, but we will try our best to work with you to find a time and location that will work for you.<br><br>
+                    
+                    Note: The submission of this form does not constitute a contract, but acts as a request for a quote for an event space reservation. You will be contacted with a formal quote. All requests are subject to availability and our ability to accommodate your request.</p>
+                <button type="reset">Reset Information</button>
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    <label for="first_name">First Name:</label>
+                    <input type="text" name="first_name" id="first_name" required>
+
+                    <label for="last_name">Last Name:</label>
+                    <input type="tel" name="last_name" id="last_name" required><br><br>
+                    
+                    <label for="phone">Phone Number:</label>
+                    <input type="text" name="phone" id="phone" required >
+                    <!-- pattern="(\d{3}\s)[\-]\d{3}[\-]\d{4}" -->
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="email" required><br><br>
+
+                    <label>Address:</label><br>
+                    <label for="Address">Street Address:</label>
+                    <input type="text" name="Address" id="Address" required>
+
+                                        
+                    <label for="city">City:</label>
+                    <input type="text" name="city" id="city" required><br>
+
+                    <label for="Address">State:</label>
+                    <select name="state" id="state">
+                        <option label="AL"></option>
+                        <option label="AK"></option>
+                        <option label="AZ"></option>
+                        <option label="AR"></option>
+                        <option label="CA"></option>
+                        <option label="CO"></option>
+                        <option label="CT"></option>
+                        <option label="DE"></option>
+                        <option label="FL"></option>
+                        <option label="GA"></option>
+                        <option label="HI"></option>
+                        <option label="ID"></option>
+                        <option label="IL"></option>
+                        <option label="IN"></option>
+                        <option label="IA"></option>
+                        <option label="KS"></option>
+                        <option label="KY"></option>
+                        <option label="LA"></option>
+                        <option label="ME"></option>
+                        <option label="MD"></option>
+                        <option label="MA"></option>
+                        <option label="MI"></option>
+                        <option label="MN"></option>
+                        <option label="MS"></option>
+                        <option label="MO"></option>
+                        <option label="MT"></option>
+                        <option label="NE"></option>
+                        <option label="NV"></option>
+                        <option label="NH"></option>
+                        <option label="NJ"></option>
+                        <option label="NM"></option>
+                        <option label="NY"></option>
+                        <option label="NC"></option>
+                        <option label="ND"></option>
+                        <option label="OH"></option>
+                        <option label="OK"></option>
+                        <option label="OR"></option>
+                        <option label="PA"></option>
+                        <option label="RI"></option>
+                        <option label="SC"></option>
+                        <option label="SD"></option>
+                        <option label="TN"></option>
+                        <option label="TX"></option>
+                        <option label="UT"></option>
+                        <option label="VT"></option>
+                        <option label="VA"></option>
+                        <option label="WA"></option>
+                        <option label="WV"></option>
+                        <option label="WI"></option>
+                        <option label="WY"></option>
+                    </select>
+                    <label for="Address">Zip Code:</label>
+                    <input type="text" name="Zip" id="Zip" pattern="\d{5}([\-]\d{4})?" required>
+                </fieldset>
+                <fieldset>
+                    <legend>Event Information</legend>
+                    <label for="Event Name">Event Name:</label>
+                    <input type="text" name="Event Name" id="Event Name" required><br><br>
+
+                    <label for="date">Date:</label> &nbsp;
+                    <input type="date" id="date">
+
+                    <label for="timestart">Starting Time:</label>
+                    <input type="time" id="timestart">
+
+                    <label for="timeend">Ending Time:</label>
+                    <input type="time" id="timeend">
+
+                    <fieldset>
+                        <legend>Event Space</legend>
+                        <label for="location">Location: </label>
+                        <select name="location" id="location">
+                            <option value="1">Nowhere, KS</option>
+                            <option value="2">Smallville, KS</option>
+                            <option value="3">Jericho, KS</option>
+                        </select><br><br>
+                        <label for="space_requirement">Space Needed For Event:</label><br>
+                        <label for="table">Table</label>
+                        <input type="radio" name="space_requirement" id="table" value="table">
+                        <label for="events_area">Events Area</label>
+                        <input type="radio" name="space_requirement" id="events_area" value="events_area">
+                        <label for="entire_restaraunt">Entire Restaraunt</label>
+                        <input type="radio" name="space_requirement" id="entire_restaraunt" value="entire_restaraunt"><br><br>
+                        <label for="public">Public or Privat Event:</label><br>
+                        <label for="public_event">Public</label>
+                        <input type="radio" name="public_event" id="public" value="public">
+                        <label for="private_event">Private</label>
+                        <input type="radio" name="public_event" id="private" value="private">
+                    </fieldset>
+                </fieldset>
+                <fieldset>
+                    <legend>Event Listing</legend>
+                    <label for="list_pic">Upload An Image For Your Listing:</label>
+                    <input type="file" id="list_pic" accept="image/jpeg image/png"><br><br>
+                    <label for="description">Listing Description</label><br>
+                    <textarea id="description"
+                    placeholder="Give a description of the event for attendees."></textarea><br><br>
+                    <label for="advertising">Advertise Your Event?</label><br>
+                    <label for="ad1">In Restaraunt</label>
+                    <input type="checkbox" name="ad1" id="ad1" value="in_restaraunt">
+                    <label for="ad2">Website Homepage</label>
+                    <input type="checkbox" name="ad2" id="ad2" value="homepage">
+                    <label for="ad3">Events Calendar</label>
+                    <input type="checkbox" name="ad3" id="ad3" value="events_calendar_list">
+                </fieldset>
+                <fieldset>
+                    <legend>Additional Information</legend>
+
+                    <label for="18plus">Is This Even Adults Only:</label><br>
+                    <label for="yes18">Yes</label>
+                    <input type="radio" name="18plus" id="yes18" value="yes18">
+                    <label for="no18">No</label>
+                    <input type="radio" name="18plus" id="no18" value="no18"><br><br>
+
+                    <label for="alcohol">Will Alcohol Be Served:</label><br>
+                    <label for="yes_alc">Yes</label>
+                    <input type="radio" name="alcohol" id="yes_alc" value="yes_alc">
+                    <label for="no_alc">No</label>
+                    <input type="radio" name="alcohol" id="no_alc" value="no_alc"><br><br>
+
+                    <label for="add_info">Additional Information</label><br>
+                    <textarea id="add_info"
+                    placeholder="Please include any relevant information for your event that Pizza Pros staff and management should be aware of."></textarea>
+
+                </fieldset><br>
+                <button type="submit">Submit</button>
+            </form>
+        </main>
+        <footer><p>Pizza Pros Inc. Coplyright 2015</p></footer>
+    </body>
+</html>

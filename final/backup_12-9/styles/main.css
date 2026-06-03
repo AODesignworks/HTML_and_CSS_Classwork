@@ -1,0 +1,661 @@
+:root {
+    --darkColor:#2b2a2a;
+    --redColor:#9c6363;
+    /* --redColor:#c40000; */
+    --lightColor01:#f5f5f5;
+    --default:"Racing Sans One", sans-serif;
+    --bodyText:'Courier New', Courier, monospace;
+}
+html{
+    background-color: var(--darkColor)
+}
+body {
+    background-image:  url(../PizzaProsBackground.jpg);
+    background-position: center;
+    background-repeat: repeat-y;
+    font-size: 100%;
+    display: grid;
+    grid-template: 175px auto 1fr 50px/1fr;
+    grid-gap: 2em;
+    grid-template-areas: 
+    "head"
+    "title"
+    "other"
+    "footer";
+}
+main {
+    border: 0em;
+    margin: 0em;
+    grid-area: other;
+    display: block;
+}
+header {
+    margin: 0em;
+    grid-area: head;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    grid-template-rows: 90px 75px;
+    grid-template-areas:
+    "logo   accart"
+    "logo   navigation";
+
+    a{
+    grid-area: logo;
+    align-self: center;
+    justify-self: center;
+    margin-top: 2em;
+    scale: 150%;
+    z-index: 2;}
+
+    div{
+    margin: 0em;
+    grid-area: accart;
+    display: block;
+    width: 90px;
+    align-content: start;
+    justify-self: end;}
+
+    
+}
+header div img{
+    margin: 0em;
+    padding: 0em;
+    height: 90px;
+}
+.order_items {
+    display: none;
+    position: relative;
+    top: -20px;
+    right: 140px;
+    min-width: 200px;
+    background-color: var(--lightColor01);
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    padding: 12px 16px;
+    border-radius: 0px 0px 10px 10px;
+    z-index: 1;
+}
+header div:hover .order_items {
+    display: block;
+}
+#mobile_menu {
+    display: none;
+}
+.slicknav_menu {
+    display: none;
+}
+header nav ul{
+    grid-area: navigation;
+    display: grid;
+    position: relative;
+    grid-template: 1fr / repeat(4, minmax(200px, 15%));
+    height: 75px;
+    margin: 0em;
+    padding: 0px;
+    align-items: span;
+    justify-content: end;
+
+    li {
+    list-style-type: none;
+    background-image: linear-gradient(#2b2a2a, #4c483e, #4c483e, #2b2a2a) ;
+    font-family: "Racing Sans One", sans-serif;
+    font-size: 2em;
+    align-content: center;
+    text-align: center;
+
+    a {
+    text-decoration: none;
+    color: wheat;}}
+}
+header nav ul ul{
+    margin: 0em ;
+    display: none;
+    position: absolute;
+    width: 15%;
+    min-width: 200px;
+    top: 100%;
+}
+header nav ul ul li{
+    background-image: none;
+    background-color: var(--darkColor);
+    float: none;
+    font-size: .7em;
+    height: 75px;
+}
+header nav ul li:hover {
+    background-image: linear-gradient(#7b6363, #7b6363) ;
+}
+header nav ul li:hover > ul {
+    display: block;
+}
+.pageTitle {
+    margin: 0em;
+    grid-area: title;
+    background-color: var(--lightColor01);
+    font-family: "Racing Sans One", sans-serif;
+    font-size: xxx-large;
+    justify-self: center;
+    width: 50%;
+    text-align: center;
+}
+#accountPage {
+    margin: auto;
+    grid-area: other;
+    width: 75%;
+    display: grid;
+    grid-template: auto auto auto auto/1fr;
+    grid-template-areas: 
+    "accountInfo"
+    "accountDetails"
+    "eventInfo"
+    "eventDetails"
+    "orderInfo"
+    "orderDetails";
+    align-items: center;
+    justify-items: center;
+
+    
+    background-color: var(--redColor);
+    border-radius: 1em;
+
+    h3{
+        width: 100%;
+        padding: .5em;
+        margin: 0em;
+        margin-left: 2em;
+        font-family: var(--default);
+        font-size: xxx-large;
+        
+    }
+    div {
+        display: grid;
+        grid-template: 1fr/1fr 1fr 1fr;
+        
+        width: 100%;
+        margin: 0em;
+        padding: 3em 0em;
+        background-color: var(--lightColor01);
+        table{
+            display: block;
+            font-family: var(--bodyText);
+            margin: auto;
+            tr{
+                th{
+                    background-color: #99daae;
+                    width: 400px;
+                }
+                td{
+                    width: 200px;
+                    a{
+                        img{
+                        width: 100%;
+                        }
+                    }
+                }
+                td.reorderCell{
+                    text-align: right;
+                }
+                td.price{
+                    width: 50px ;
+                    text-align: right;
+                }
+            }
+            tr.breakstart td{
+                border-top: 1px solid black;
+                font-weight: bold;
+            }
+        }
+    }
+}
+#homepage {
+    grid-area: main;
+
+    article{
+    display: grid;
+    grid-template: 450px / 1fr 1fr;
+
+    a {
+    margin: auto;
+    height: 450px;
+    width: 600px;
+    align-self: center;
+    img {
+        width: 100%;
+    }}}
+
+    aside {                                 /* this week event bar */
+    font-family: "Racing Sans One", sans-serif;
+    font-size: xx-large;
+    margin: 0em;
+    margin-bottom: 1em;
+    color: var(--lightColor01);
+
+    ul { 
+    margin: 0em;
+    padding: 0em;
+    display: grid;
+    grid-template: 200px / repeat(7, 14%);
+    background-color: rgb(0, 0, 50);
+    align-items: center;
+    justify-items: center;
+
+    li {
+    color: var(--darkColor);
+    background-color: #f1dde2;
+    font-family: "Racing Sans One", sans-serif;
+    font-size: large;
+    height: 120px;
+    width: 150px;
+    padding: 1em;
+    border-radius: 4px;
+    list-style-type: none;}
+
+    ul {
+    display: block;
+    height: 90%;
+    width: 90%;
+    padding: 0px;
+    margin: 0px;
+    border-radius: 0px;
+
+    li{
+    align-self: flex-start;
+    padding: 0em;
+    border-radius: 0px;
+    font-size:.75em;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    height: 100%;
+    width: 100%;
+    padding-right: 1em;
+    margin: 0px;
+
+    p{
+    padding: 0em;
+    margin: 0em;
+    height: 2em;}
+
+    a{
+    padding: 0em;
+    display: block;
+    background: none;
+    margin-top: 0em;
+    width: 100%;
+    margin-left: 0em;
+    height: 2em;}}}}}
+}
+.weekend {
+    background-color: #99daae;
+}
+#promo2 {
+    display: grid;
+    grid-template: 400px 400px/ 1fr;
+
+    p {
+    height: 380px;
+    width: 60%;
+    justify-self: center;}
+}
+#Event_Form {
+    grid-area: other;
+    margin-left: 6em;
+    margin-right: 6em;
+    padding: 3em;
+    border: 10px solid var(--darkColor);
+    border-radius: 2em;
+    background-color: var(--lightColor01);
+
+    p {
+    font-size: large;
+    max-width: 900px;}
+
+    textarea {
+    height: 5em;
+    width: 50em;}
+}
+@media only screen and (max-width: 1520px) {
+    #homepage aside ul {
+        grid-template: 200px 200px / repeat(5, 20%);}
+}
+@media only screen and (max-width: 1120px) {
+    /* #nav_menu {display: none;}
+    #mobile_menu {display: block;}
+    .slicknav_menu {display:block;
+        position: absolute;
+        margin-top: 75px;
+        justify-self: end;
+        background-color: #2B2a2a !important;
+    } */
+    #homepage article {
+        grid-template: 400px 400px/ 1fr;
+    }
+    #homepage article p {
+        width: 75%;
+    }
+}
+#events_listing {
+    display: grid;
+    grid-template: 75px auto 75px auto/1fr 1fr;
+    grid-template-areas: 
+    "head1 head2"
+    "rolling_events today"
+    "head3 head3"
+    "calendar calendar";
+
+    h3{
+        margin: auto;
+        justify-self: center;
+        align-self: center;
+        font-size: xxx-large;
+        font-family: "Racing Sans One", sans-serif;
+        text-align: center;
+        width: 50%;
+        background-color: var(--lightColor01);
+    }
+    h4{
+        margin: auto;
+        justify-self: center;
+        align-self: center;
+        font-size: xxx-large;
+        font-family: "Racing Sans One", sans-serif;
+        text-align: center;
+        width: 50%;
+        background-color: var(--lightColor01);
+    }
+
+    a {
+    grid-area: rolling_events;
+    align-self: center;
+    justify-self: center;
+    height: 480px;
+    width: 640px;
+    background-color: var(--lightColor01);
+    
+    img {
+        width: 100%;
+    }}
+}
+#todays_events {
+    margin: 2em;
+    grid-area: today;
+    padding: 2em;
+    align-self: center;
+    justify-self: center;
+    background-color: var(--lightColor01);
+    border-collapse: collapse;
+
+    th,td{
+    border: 2px solid var(--darkColor);
+    width: 200px;
+    height: 20px;}
+}
+#calendarHeader {
+    grid-area: head3;
+}
+#event_calendar{
+    grid-area: calendar;
+    margin: 2em;
+    align-self: flex-start;
+    justify-self: center;
+    
+    background-color: var(--lightColor01);
+    border-collapse: collapse;
+    
+    th{
+    width: 125px;
+    height: 50px;
+    background-color: #f1dde2;
+    }
+    td:nth-child(even){
+        background-color: white;
+    }
+    td{
+        border-top: 2px solid var(--darkColor);
+        height: 100px;
+        vertical-align: top;
+    }
+}
+#todays_events thead {
+    background-color: gray !important;
+}
+#order_accord{
+    background-color: var(--redColor);
+    margin: auto;
+    width: 75%;
+    grid-area: other;
+    border-radius: 1em;
+
+    h3{
+        padding: .5em;
+        border-bottom: 3px solid var(--darkColor);
+        margin-left: 2em;
+        a {
+            padding: 0em;
+            font-family: var(--default);
+            text-decoration: none;
+            color: black;
+            font-size: xxx-large;
+        }
+    }
+
+    fieldset {
+        legend {
+            font-family: var(--default);
+            font-size: x-large;
+        }
+
+        
+    textarea {
+        height: 5em;
+        width: 50em;}
+    }
+
+    div{
+    overflow: hidden;
+    height: 0;
+
+    form {
+        margin: 1em;
+    }
+    
+    h3 {font-family: var(--default);
+        margin: 0em;
+        font-size: large;
+    }}
+
+    div:target{
+    background-color: var(--lightColor01);
+    height: auto;}
+}
+#nutrition_accord {
+    background-color: var(--redColor);
+    margin: auto;
+    width: 75%;
+    grid-area: other;
+    border-radius: 1em;
+
+    h3{
+        padding: .5em;
+        margin-left: 2em;
+        border-bottom: 3px solid var(--darkColor);
+        a {
+            padding: 0em;
+            font-family: var(--default);
+            text-decoration: none;
+            color: black;
+            font-size: xxx-large;
+        }
+    }
+    
+    div{
+    padding: 0em;
+    overflow: hidden;
+    height: 0;
+    font-family: var(--default);
+    font-size: x-large;
+
+    h4{
+        margin: 0em;
+        display: none;
+    }
+    }
+
+    div:target{
+    padding: 1em;
+    background-color: var(--lightColor01);
+    height: auto;
+    
+    h4{
+        display: inline;
+    }
+    table{
+        display: inline;
+    }
+    }
+}
+.nutritionTable{
+    display: none;
+    margin-top: 0em;
+    th{
+    font-size: large;
+    background-color: #99daae;
+    width: 110px;
+    }
+    td{
+        font-size: medium;
+        font-family: var(--bodyText);
+    }
+}
+.nutritionHeadings {
+    width: 135px;
+    font-family: var(--bodyText);
+}
+.orderForm {
+    border: none;
+}
+#info_page{
+    display: grid;
+    grid-template: auto auto auto/ 1fr;
+
+    div {
+    display: inline;
+    background-color: var(--lightColor01);
+    width: 75%;
+    margin: 1em auto;
+    padding: 2em;
+    border-radius: 1em;
+
+    img {
+        width: 30%;
+        float: right;
+        margin: 2em;
+    }
+
+    p {
+    padding-left: 0em;
+    margin-left: 2em;
+    margin-right: 2em;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-large;}
+    
+    h3 {
+    padding-bottom: 1em;
+    font-family: "Racing Sans One", sans-serif;
+    font-size: xx-large;
+    margin: 0em;}
+
+    h4{
+    font-family: var(--default);
+    margin-top: 0em;
+    margin-bottom: .5em;
+    font-size: xx-large;
+    margin-left: 1em;
+}}
+}
+.locations {
+    display: block;
+    p {
+        margin-left: 3em !important;
+        margin-right: 3em !important;
+    }
+}
+.locationImages {
+    margin: 1em !important;
+    clear: both;
+    float: left !important;
+    width: 15% !important;
+}
+#millImagesL {
+    padding: 0em 2em 0em 0em;
+    float: left !important;
+    width: 20% !important;
+}
+#millImagesR {
+    padding: 1em;
+    float: right !important;
+    width: 20% !important;
+}
+#deal_grid{
+    grid-area: other;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas: 
+    "title title title"
+    "deals deals deasl"
+    "deals deals deasl"
+    "deals deals deasl";
+    align-items: center;
+    justify-items: center;
+}
+.dealsquare {
+    background-color: var(--lightColor01);
+    border: 3px dashed var(--darkColor);
+    width: 75%;
+    margin: 2em 0em;
+    img {
+        padding: 0em;
+        width: 100%;
+    }
+}
+#cart {
+    grid-area: other;
+    margin: auto;
+    border-radius: 1em;
+    padding: 3em;
+    width: 60%;
+    background-color: var(--lightColor01);
+    h3{
+        font-family: var(--default);
+        font-size: xxx-large;
+        margin: 0em;
+    }
+    table{
+        margin: 3em auto;
+        border: 1px solid black;
+        tr{
+            td{
+                width: 600px;
+            }
+            td.price{
+                width: 200px;
+                text-align: right;
+            }
+            td.placeCell{
+                text-align: right;
+            }
+        }
+        tr.breakstart {
+            td{
+            border-top: 1px solid black;
+            }
+        }
+    }
+}
+footer {
+    grid-area: footer;
+    background-color: var(--darkColor);
+    margin-left: 3em;
+    color: var(--lightColor01);
+    height: 40px;
+    align-items: center;
+    justify-items: center;
+}

@@ -1,0 +1,8 @@
+[10-Dec-2024 06:04:28 UTC] PHP Warning:  Undefined variable $subject in /home/creat796/public_html/ogasa/webdev114/final/events/sendmail.php on line 205
+[10-Dec-2024 06:04:28 UTC] PHP Deprecated:  mail(): Passing null to parameter #2 ($subject) of type string is deprecated in /home/creat796/public_html/ogasa/webdev114/final/events/sendmail.php on line 205
+[10-Dec-2024 06:26:57 UTC] PHP Warning:  Undefined array key "Event Name" in /home/creat796/public_html/ogasa/webdev114/final/events/sendmail.php on line 101
+[10-Dec-2024 06:26:57 UTC] PHP Warning:  Undefined array key "date" in /home/creat796/public_html/ogasa/webdev114/final/events/sendmail.php on line 104
+[10-Dec-2024 06:26:57 UTC] PHP Warning:  Undefined array key "timestart" in /home/creat796/public_html/ogasa/webdev114/final/events/sendmail.php on line 107
+[10-Dec-2024 06:26:57 UTC] PHP Warning:  Undefined array key "timeend" in /home/creat796/public_html/ogasa/webdev114/final/events/sendmail.php on line 110
+[10-Dec-2024 06:26:57 UTC] PHP Warning:  Undefined variable $subject in /home/creat796/public_html/ogasa/webdev114/final/events/sendmail.php on line 205
+[10-Dec-2024 06:26:57 UTC] PHP Deprecated:  mail(): Passing null to parameter #2 ($subject) of type string is deprecated in /home/creat796/public_html/ogasa/webdev114/final/events/sendmail.php on line 205

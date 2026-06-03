@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title> Pizza Pros | Food and Events</title>
+        <meta name="description" content="Since 1985 Pizza Pros has served Kansas customers. Now with three locations, we offer catering, event space, and convenient dinig, we take pizza professionally">
+        <link rel="stylesheet" href="../styles/main.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&display=swap" rel="stylesheet">
+        <link rel="icon" href="/final/images/PizzaPros2Logo.png">
+        <link rel="stylesheet" href="final/styles/slicknav.css">
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="js/SlickNav-1.0.10/jquery.slicknav.js"></script>
+        <script type="text/javascript">
+            $(document).ready(function(){
+                $('#nav_menu').slicknav({prependto:"mobile_menu"});
+            });
+        </script>
+    </head>
+    <body>
+        <header>
+            <a href="../index.html"> <img src="../images/PizzaProLogo2.png" alt="Pizza Pros Logo" height= 150px ></a>
+            <div>
+                <a href="../cart.html" title="your order"> <img src="../images/grocery-store.png" alt="cart"></a>
+                <div class="order_items" >
+                    <pre>Your Order:
+
+Pizza 1(1-topping)  $5.99
+Crust:
+thin
+Toppings:
+Pepperoni
+
+Pizza 2(1-topping)  $5.99
+Crust:
+thin
+Toppings:
+Sausage
+Mozzarella(extra)   $1.00
+Sauce(none)
+
+Total(pre-tax)      11.99 </pre>
+<button>Reset</button>
+<button onclick="window.location.href='cart.html'">Check Out</button>
+                </div>
+            </div>  
+            <nav id="mobile_menu"></nav>
+            <nav id="nav_menu">
+                <ul>
+                    <li><a href="../order.html">Order</a>
+                        <ul>
+                            <li><a href="../deals.html">Deals</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../events/events.html">Events</a>
+                        <ul>
+                            <li><a href="../account.html#events">My Events</a></li>
+                            <li><a href="../events/book_events.html">Book Event</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../info.html">Info</a>
+                        <ul>
+                            <li><a href="../nutrition.html">Nutrition</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../account.html">Account</a>
+                    </li>
+                </ul></nav></header>
+        <h2 class="pageTitle">Events 12/18</h2>
+        <main>
+            <div id="events_listing">
+                <h3>Featuring</h3>
+                <a href="../events/events-12-18-24.html"><img src="../images/events/KansasQuiltingExchange.jpg"></a>
+                <h3>Timetable</h3>
+                <table id="todays_events">
+                    <thead>
+                        <th>Time</th>
+                        <th>Event</th>
+                        <th></th>
+                    </thead>
+                    <tr>
+                        <td>9:00am</td>
+                        <td>Open</td>
+                    </tr>
+                    <tr>
+                        <td>10:00am</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>11:00am</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>12:00pm</td>
+                        <td rowspan="3">Kansas Quilting Exchange</td>
+                        <td rowspan="3">Public Event, $5 Charge</td>
+                    </tr>
+                    <tr>
+                        <td>1:00pm</td>
+                    </tr>
+                    <tr>
+                        <td>2:00am</td>
+                    </tr>
+                    <tr>
+                        <td>3:00am</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>4:00am</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>5:00am</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>6:00am</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>7:00am</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>8:00am</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>9:00am</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>10:00am</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>11:00am</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>12:00am</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>1:00am</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>2:00am</td>
+                        <td>Close</td>
+                    </tr>
+                </table>
+                <h4 id="calendarHeader">December Events</h3>
+                <table id="event_calendar">
+                    <tr>
+                        <th>Mon</th>
+                        <th>Tue</th>
+                        <th>Wed</th>
+                        <th>Thur</th>
+                        <th>Fri</th>
+                        <th>Sat</th>
+                        <th>Sun</th>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>4</td>
+                        <td>5</td>
+                        <td>6</td>
+                        <td>7</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>9</td>
+                        <td>10</td>
+                        <td>11</td>
+                        <td>12</td>
+                        <td>13</td>
+                        <td>14</td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>16</td>
+                        <td>17</td>
+                        <td>18<a href="events-12-18-24.html">Events:<br>Kansas Quilting<br>Exchange(12pm)</a></td>
+                        <td>19</td>
+                        <td>20 <a href="events.html">Events:<br>Headbox(9pm)<br>Maraschino(11pm)</a></td>
+                        <td>21<a href="events-12-21-24.html">Events<br>Dory Drive(12am)</a></td>
+                    </tr>
+                    <tr>
+                        <td>22<a href="events-12-22-24.html">Events:<br>Sultans of Swing<br>(9pm)</a></td>
+                        <td>23</td>
+                        <td>24</td>
+                        <td>25</td>
+                        <td>26</td>
+                        <td>27</td>
+                        <td>28</td>
+                    </tr>
+                    <tr>
+                        <td>29</td>
+                        <td>30</td>
+                        <td>31</td>
+                        <td>1</td>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>4</td>
+                    </tr>
+                </table>
+            </div>
+        </main>
+        <footer><p>Pizza Pros Inc. Coplyright 2015</p></footer>
+    </body>
+</html>

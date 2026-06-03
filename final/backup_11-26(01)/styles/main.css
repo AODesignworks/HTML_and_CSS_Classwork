@@ -1,0 +1,386 @@
+:root {
+    --darkColor:#2b2a2a;
+    --lightColor01:#f5f5f5;
+}
+
+html{
+    background-color: var(--darkColor)}
+body {
+    background-image:  url(../PizzaProsBackground.jpg);
+    background-position: center;
+    background-repeat: repeat-y;
+    font-size: 100%;
+    display: grid;
+    grid-template: 175px auto 1fr 50px/1fr;
+    grid-gap: 4em;
+    grid-template-areas: 
+    "head"
+    "title"
+    "other"
+    "footer";
+}
+main {
+    grid-area: other;
+}
+header {
+    margin: 0em;
+    grid-area: head;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    grid-template-rows: 90px 75px;
+    grid-template-areas:    "logo   accart"
+                            "logo   navigation";}
+header a{
+    grid-area: logo;
+    align-self: center;
+    justify-self: center;
+    margin-top: 2em;
+    scale: 150%;
+    z-index: 2;}
+header div{
+    margin: 0em;
+    grid-area: accart;
+    display: block;
+    width: 90px;
+    align-content: start;
+    justify-self: end;}
+header div img{
+    margin: 0em;
+    padding: 0em;
+    height: 90px;
+    /* width: 65px; */}
+.order_items {
+    display: none;
+    position: relative;
+    top: -20px;
+    right: 140px;
+    min-width: 200px;
+    background-color: var(--lightColor01);
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    padding: 12px 16px;
+    border-radius: 0px 0px 10px 10px;
+    z-index: 1;}
+header div:hover .order_items {
+    display: block;}
+#mobile_menu {
+    display: none; }
+.slicknav_menu {
+    display: none;}
+header nav ul{
+    grid-area: navigation;
+    display: grid;
+    position: relative;
+    grid-template: 1fr / repeat(4, minmax(200px, 15%));
+    height: 75px;
+    margin: 0em;
+    padding: 0px;
+    align-items: span;
+    justify-content: end;}
+header nav ul li {
+    list-style-type: none;
+    background-image: linear-gradient(#2b2a2a, #4c483e, #4c483e, #2b2a2a) ;
+    font-family: "Racing Sans One", sans-serif;
+    font-size: 2em;
+    align-content: center;
+    text-align: center;}
+header nav ul li a {
+    text-decoration: none;
+    color: wheat;
+}
+header nav ul ul{
+    margin: 0em ;
+    display: none;
+    position: absolute;
+    width: 15%;
+    min-width: 200px;
+    top: 100%;}
+header nav ul ul li{
+    background-image: none;
+    background-color: var(--darkColor);
+    float: none;
+    font-size: .7em;
+    height: 75px;}
+header nav ul li:hover {
+    background-image: linear-gradient(#7b6363, #7b6363) ;}
+header nav ul li:hover > ul {
+    display: block;}
+.pageTitle {
+    margin: 0em;
+    grid-area: title;
+    background-color: antiquewhite;
+    font-family: "Racing Sans One", sans-serif;
+    font-size: xxx-large;
+    justify-self: center;
+    width: 50%;
+    text-align: center;
+}
+    main article{
+    display: grid;
+    grid-template: 400px / repeat(2, 1fr);
+    /* background-color: rgb(189, 208, 227); */}
+#accountPage {
+    grid-area: other;
+    display: grid;
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas: 
+    "title title title"
+    "deals deals deasl"
+    "deals deals deasl"
+    "deals deals deasl";
+    align-items: center;
+    justify-items: center;
+}
+main article p {
+    height: 360px;
+    width: 90%;
+    align-self: center;
+    justify-self: center;
+    background-color: rgb(116, 162, 208);}
+main aside {
+    font-family: "Racing Sans One", sans-serif;
+    font-size: xx-large;
+    margin: 0em;
+    color: var(--lightColor01);}
+main aside ul { 
+    margin: 0em;
+    padding: 0em;
+    display: grid;
+    grid-template: 200px / repeat(7, 14%);
+    background-color: rgb(0, 0, 50);
+    align-items: center;
+    justify-items: center;
+}
+main aside ul li {
+    color: var(--darkColor);
+    background-color: #f1dde2;
+    font-family: "Racing Sans One", sans-serif;
+    font-size: large;
+    height: 120px;
+    width: 150px;
+    padding: 1em;
+    border-radius: 4px;
+    list-style-type: none;
+}
+main aside ul ul {
+    display: block;
+    height: 90%;
+    width: 90%;
+    padding: 0px;
+    margin: 0px;
+    border-radius: 0px;
+}
+main aside ul ul li{
+    align-self: flex-start;
+    padding: 0em;
+    border-radius: 0px;
+    font-size:.75em;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    height: 100%;
+    width: 100%;
+    padding-right: 1em;
+    margin: 0px;
+}
+main aside ul ul li p{
+    padding: 0em;
+    margin: 0em;
+    height: 2em;
+} 
+main aside ul ul li a{
+    padding: 0em;
+    display: block;
+    background: none;
+    margin-top: 0em;
+    width: 100%;
+    margin-left: 0em;
+    height: 2em;
+}
+.weekend {
+    background-color: #99daae;
+}
+#promo2 {
+    display: grid;
+    grid-template: 400px 400px/ 1fr;
+}
+#promo2 p {
+    height: 380px;
+    width: 60%;
+    justify-self: center;
+}
+form {
+    grid-area: other;
+    margin-left: 6em;
+    margin-right: 6em;
+    padding: 3em;
+    border: 10px solid var(--darkColor);
+    border-radius: 2em;
+    background-color: var(--lightColor01);
+}
+form p {
+    font-size: large;
+    max-width: 900px;
+}
+form textarea {
+    height: 5em;
+    width: 50em;
+}
+@media only screen and (max-width: 1520px) {
+    main aside ul {
+        grid-template: 200px 200px / repeat(5, 20%);
+}
+@media only screen and (max-width: 1120px) {
+    #nav_menu {display: none;}
+    #mobile_menu {display: block;}
+    .slicknav_menu {display:block;
+        position: absolute;
+        margin-top: 75px;
+        justify-self: end;
+        background-color: #2B2a2a !important;
+    }
+    }
+    main article {
+        grid-template: 400px 400px/ 1fr;
+    }
+    main article p {
+        width: 75%;
+    }
+}
+#events_listing {
+    display: grid;
+    grid-template: 75px 600px 900px/1fr 1fr;
+    grid-template-areas: 
+    "head head"
+    "rolling_events today"
+    "calendar calendar";
+}
+#events_listing p {
+    grid-area: head;
+    margin: 0em;
+    justify-self: center;
+    align-self: stretch;
+    font-size: xxx-large;
+    font-family: "Racing Sans One", sans-serif;
+    text-align: center;
+    width: 50%;
+    background-color: antiquewhite;
+}
+#events_listing a {
+    grid-area: rolling_events;
+    align-self: center;
+    justify-self: center;
+    height: 480px;
+    width: 640px;
+    background-color: var(--lightColor01);
+}
+#todays_events {
+    grid-area: today;
+    padding: 2em;
+    align-self: center;
+    justify-self: center;
+    background-color: var(--lightColor01);
+    border-collapse: collapse;
+}
+#todays_events th,td{
+    border: 2px solid var(--darkColor);
+    width: 200px;
+    height: 20px;
+}
+#event_calendar{
+    grid-area: calendar;
+    padding: 2em;
+    align-self: flex-start;
+    justify-self: center;
+    background-color: var(--lightColor01);
+    border-collapse: collapse;}
+#event_Calendar th{
+    width: 100px;
+    height: 100px;
+}    
+todays_events thead {
+    background-color: gray !important;
+}
+.orderHeader{
+    display: grid;
+    background-color: #99daae;
+    justify-self: center;
+    width: 75%;
+}
+#accordion{
+    grid-area: other;
+    margin-left: 5em;
+}
+#accordion div{
+    overflow: hidden;
+    height: 0;
+}
+#accordion div:target{
+    background-color: antiquewhite;
+    height: 200px;
+}
+.orderForm {
+    border: none;
+}
+#info_page{
+    display: grid;
+    grid-template: auto/ 1fr;
+}
+#info_page div {
+    display: block;
+    background-color: #f1dde2;
+    margin: 1em 4em;
+    border-radius: 1em;
+}
+#info_page h3 {
+    font-family: "Racing Sans One", sans-serif;
+    font-size: larger;
+    margin: 2em;
+
+}
+#info_page h4{
+    font-family: "Racing Sans One", sans-serif;
+    margin-left: 4em;
+}
+#info_page p {
+    display: block;
+    margin: 1em 5em;
+    font-family: 'Courier New', Courier, monospace;
+    width: 75%;
+}
+#deal_grid{
+    grid-area: other;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas: 
+    "title title title"
+    "deals deals deasl"
+    "deals deals deasl"
+    "deals deals deasl";
+    align-items: center;
+    justify-items: center;
+}
+#deal_grid h2 {
+    margin: 0em;
+    background-color: antiquewhite;
+    grid-area: title;
+    font-family: "Racing Sans One", sans-serif;
+    font-size: xxx-large;
+    align-self: center;
+    width: 50%;
+    text-align: center;
+}
+.dealsquare {
+    background-color: antiquewhite;
+    border: 3px dashed var(--darkColor);
+    width: 75%;
+    aspect-ratio: 1 / 1;
+    margin: 2em 0em;
+}
+footer {
+    grid-area: footer;
+    background-color: var(--darkColor);
+    margin-left: 3em;
+    color: var(--lightColor01);
+    height: 40px;
+    align-items: center;
+    justify-items: center;
+}

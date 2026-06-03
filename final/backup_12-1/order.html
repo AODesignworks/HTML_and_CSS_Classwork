@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title> Pizza Pros | Food and Events</title>
+        <meta name="description" content="Since 1985 Pizza Pros has served Kansas customers. Now with three locations, we offer catering, event space, and convenient dinig, we take pizza professionally">
+        <link rel="stylesheet" href="../final/styles/main.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&display=swap" rel="stylesheet">
+        <link rel="icon" href="/final/images/PizzaPros2Logo.png">
+        <link rel="stylesheet" href="final/styles/slicknav.css">
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="js/SlickNav-1.0.10/jquery.slicknav.js"></script>
+        <script type="text/javascript">
+            $(document).ready(function(){
+                $('#nav_menu').slicknav({prependto:"mobile_menu"});
+            });
+        </script>
+    </head>
+    <body>
+        <header>
+            <a href="index.html"> <img src="images/PizzaProLogo2.png" alt="Pizza Pros Logo" height= 150px ></a>
+            <div>
+                <a href="./cart.html" title="your order"> <img src="images/grocery-store.png" alt="cart"></a>
+                <div class="order_items" >
+                    <pre>Your Order:
+
+Pizza 1(1-topping)  $5.99
+Crust:
+thin
+Toppings:
+Pepperoni
+
+Pizza 2(1-topping)  $5.99
+Crust:
+thin
+Toppings:
+Sausage
+Mozzarella(extra)   $1.00
+Sauce(none)
+
+Total(pre-tax)      11.99 </pre>
+<button>Reset</button>
+<button onclick="window.location.href='cart.html'">Check Out</button>
+                </div>
+            </div>  
+            <nav id="mobile_menu"></nav>
+            <nav id="nav_menu">
+                <ul>
+                    <li><a href="./order.html">Order</a>
+                        <ul>
+                            <li><a href="./deals.html">Deals</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="./events/events.html">Events</a>
+                        <ul>
+                            <li><a href="./account.html#events">My Events</a></li>
+                            <li><a href="./events/book_events.html">Book Event</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="./info.html">Info</a>
+                        <ul>
+                            <li><a href="./nutrition.html">Nutrition</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="./account.html">Account</a></li>
+                </ul>
+            </nav>
+        </header>
+        <h2 class="pageTitle">Order Menu</h2>
+        <main>
+            <div id="order_accord">
+                <h3><a href="#pizza">Pizza!</a></h3>
+                <div id="pizza"><form class="orderForm" id="orderPizza">
+                    <button type="reset">Start Over</button>
+                    <fieldset>
+                        <legend>Size</legend>
+                        <input type="radio" name="size" id="small" value="small" checked>
+                        <label for="small">small(12&#34;)</label>
+                        <input type="radio" name="size" id="medium" value="medium">
+                        <label for="medium">medium(14&#34;)</label>
+                        <input type="radio" name="size" id="large" value="large">
+                        <label for="large">large(16&#34;)</label>
+                        <input type="radio" name="size" id="jumbo" value="jumbo">
+                        <label for="jumbo">JUMBO(24&#34;)</label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Crust Type</legend>
+                        <input type="radio" name="crust" id="thin" value="thin" checked>
+                        <label for="thin">Thin Crust(12&#34;)</label>
+                        <input type="radio" name="crust" id="hand" value="hand">
+                        <label for="hand">Hand Tossed(14&#34;)</label>
+                        <input type="radio" name="crust" id="pan" value="pan">
+                        <label for="pan">Pan(16&#34;)</label>
+                        <input type="radio" name="crust" id="sausageC" value="sausageC">
+                        <label for="sausageC">Sausage Crust(gluten Free)</label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>toppings</legend>
+                        <h3>Pepperoni</h3>
+                        <input type="radio" name="pepperoni" id="none" value="none" checked>
+                        <label for="none">None</label>
+                        <input type="radio" name="pepperoni" id="right_half" value="right_half">
+                        <label for="right_half">Right Half</label>
+                        <input type="radio" name="pepperoni" id="left_half" value="left_half">
+                        <label for="left_half">Left Half</label>
+                        <input type="radio" name="pepperoni" id="whole" value="whole">
+                        <label for="whole">Whole</label>
+
+                        <h3>Sausage</h3>
+                        <input type="radio" name="sausage" id="none" value="none" checked>
+                        <label for="none">None</label>
+                        <input type="radio" name="sausage" id="right_half" value="right_half">
+                        <label for="right_half">Right Half</label>
+                        <input type="radio" name="sausage" id="left_half" value="left_half">
+                        <label for="left_half">Left Half</label>
+                        <input type="radio" name="sausage" id="whole" value="whole">
+                        <label for="whole">Whole</label>
+                        
+                        <h3>Mushrooms</h3>
+                        <input type="radio" name="mushrooms" id="none" value="none" checked>
+                        <label for="none">None</label>
+                        <input type="radio" name="mushrooms" id="right_half" value="right_half">
+                        <label for="right_half">Right Half</label>
+                        <input type="radio" name="mushrooms" id="left_half" value="left_half">
+                        <label for="left_half">Left Half</label>
+                        <input type="radio" name="mushrooms" id="whole" value="whole">
+                        <label for="whole">Whole</label>
+                        
+                        <h3>Onion</h3>
+                        <input type="radio" name="onion" id="none" value="none" checked>
+                        <label for="none">None</label>
+                        <input type="radio" name="onion" id="right_half" value="right_half">
+                        <label for="right_half">Right Half</label>
+                        <input type="radio" name="onion" id="left_half" value="left_half">
+                        <label for="left_half">Left Half</label>
+                        <input type="radio" name="onion" id="whole" value="whole">
+                        <label for="whole">Whole</label>
+                        
+                        <h3>Bell Pepper</h3>
+                        <input type="radio" name="peppers" id="none" value="none" checked>
+                        <label for="none">None</label>
+                        <input type="radio" name="peppers" id="right_half" value="right_half">
+                        <label for="right_half">Right Half</label>
+                        <input type="radio" name="peppers" id="left_half" value="left_half">
+                        <label for="left_half">Left Half</label>
+                        <input type="radio" name="peppers" id="whole" value="whole">
+                        <label for="whole">Whole</label>
+                        
+                        <h3>Jalapeño</h3>
+                        <input type="radio" name="jalapeño" id="none" value="none" checked>
+                        <label for="none">None</label>
+                        <input type="radio" name="jalapeño" id="right_half" value="right_half">
+                        <label for="right_half">Right Half</label>
+                        <input type="radio" name="jalapeño" id="left_half" value="left_half">
+                        <label for="left_half">Left Half</label>
+                        <input type="radio" name="jalapeño" id="whole" value="whole">
+                        <label for="whole">Whole</label><br><br>
+
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Notes</legend>
+                        <label for="notes">Special Instructions:</label>
+                        <textarea id="notes"
+                        placeholder="Please include any special instructions for our staff."></textarea>
+    
+                    </fieldset><br><br>
+                        <button type="submit">Add To Order</button>
+                </form></div>
+
+                <h3><a href="#pasta">Pasta!</a></h3>
+                <div id="pasta"><form class="orderForm" id="orderPasta">
+                    <button type="reset">Start Over</button>
+                    <fieldset>
+                        <legend>Type</legend>
+                        <label for="type">Type: </label>
+                        <select name="type" id="type">
+                            <option value="1">Spaghetti</option>
+                            <option value="2">Beef Ravioli</option>
+                            <option value="3">Cheese Ravioli</option>
+                            <option value="4">Penne</option>
+                            <option value="5">Alfredo</option>
+                        </select>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Quantity</legend>
+                        <label for="quantity">Quantity:</label>
+                        <select name="quantity" id="quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select><br>
+                    </fieldset>
+                    <button type="submit">Add To Order</button>
+                </form></div>
+
+                <h3><a href="#sides">Sides!</a></h3>
+                <div id="sides"><form class="orderForm" id="orderSides">
+                    <button type="reset">Start Over</button>
+                    <fieldset>
+                        <legend>Type</legend>
+                        <label for="type">Type: </label>
+                        <select name="type" id="type">
+                            <option value="1">Garlic Bread</option>
+                            <option value="2">Mozzarella Sticks</option>
+                            <option value="3">Jalapeño Poppers</option>
+                            <option value="4">Cheese Curds</option>
+                            <option value="5">Deep Fried Butter</option>
+                            <option value="6">Garden Salad</option>
+                        </select>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Quantity</legend>
+                        <label for="quantity">Quantity:</label>
+                        <select name="quantity" id="quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select><br>
+                    </fieldset>
+                    <button type="submit">Add To Order</button>
+                </form></div>
+
+                <h3><a href="#beverages">Beverages!</a></h3>
+                <div id="beverages"><form class="orderForm" id="orderBeverages">
+                    <button type="reset">Start Over</button>
+                    <fieldset>
+                        <legend>Type</legend>
+                        <label for="type">Type: </label>
+                        <select name="type" id="type">
+                            <option value="1">Cola</option>
+                            <option value="2">Lemon Lime</option>
+                            <option value="3">Rootbeer</option>
+                            <option value="4">Water</option>
+                            <option value="5">Milk</option>
+                        </select>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Quantity</legend>
+                        <label for="quantity">Quantity:</label>
+                        <select name="quantity" id="quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select><br>
+                    </fieldset>
+                    <button type="submit">Add To Order</button>
+                </form></div>
+            </div>
+        </main>
+        <footer><p>Pizza Pros Inc. Coplyright 2015</p></footer>
+    </body>
+</html>

@@ -1,0 +1,182 @@
+html {
+    background-image: linear-gradient(to right, white 0%, white 15%, black 15%, black 16%, red 16%, red 84%, black 84%, black 85%, white 85%, white 100%);}
+header {
+    background-image: url(../images/checker.png);
+    border-top: 4px solid black;
+    border-bottom: 4px solid black;
+    margin-bottom: 0em;}
+header a {
+    margin: 0em;
+    padding: 0em;
+    position: absolute;
+    left: 10;
+    top: 0;}
+header h1{
+    font-family: notable, sans-serif;
+    color: rgb(255, 0, 0);
+    -webkit-text-stroke: 2px black;
+    text-shadow: -3px 3px black;
+    height: 75px;
+    margin-top: 0em;
+    margin-bottom: 0em;
+    margin-left: 0em;
+    padding: 0em;
+    font-size: 50pt;
+    text-align: center;}
+header h1 span {
+    font-family: "Noto Serif", serif;
+    color: green;
+    font-weight: bolder;}
+header h2 {
+    font-family: "Noto Serif", serif;
+    text-align: center;
+    margin-left: 0em;
+    margin-top: 0em;
+    margin-bottom: 0em;
+    padding: 0em;
+    font-size: 25pt;
+    font-style: oblique;}
+aside {
+    position: absolute;
+    top: 200px;
+    margin: 0em;
+    padding: .5em;
+    padding-right: 0em;
+    float: left;
+    border: 4px solid rgb(72, 50, 2);
+    border-radius: 5% 25% 25% 5%;
+    width: 14%;
+    background-color: beige;}
+aside h2 {
+    padding: 0em;
+    margin: 0em;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16pt;}
+address{
+    font-size: 12pt;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;} 
+time {
+    font-size: 12pt;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;}
+article{
+    align-content: center;}
+#nav_menu ul{
+    list-style: none;
+    position: relative;
+    margin-left: 20%;
+    margin-top: 0.25em;
+    padding-left: 0em;
+    text-align: center;}
+#nav_menu ul li {float: left;
+    width: 15%;}
+#nav_menu ul li a {
+    display: block;
+    padding-top: 1em;
+    padding-bottom: 1em;
+    text-decoration: none;
+    background-image: linear-gradient(green, rgb(0, 192, 58), green) ;
+    color: whitesmoke;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bolder;
+    border-top: 4px solid black;    border-bottom: 4px solid black;}
+#nav_menu ul ul {
+    margin: 0em ;
+    display: none;
+    position: absolute;
+    top: 100%;
+    width: 15%;
+    border: none;
+}
+#nav_menu ul ul li{
+    width: 100%;
+    float: none;}
+#nav_menu ul li:hover > ul {
+    display: block;}
+#nav_menu ul ul li a {
+        background-image: none;
+        background-color: white;
+        border: none;
+        color: black;
+        border-bottom: 3px solid green;}
+#nav_menu > ul::after {
+    content: " ";
+    display: block;
+    clear: both;}
+#nav_menu ul li.first_menu a {
+    border-left: 4px solid black;    border-radius: 32px 0px 0px 32px;}
+#nav_menu ul li.last_menu a {
+    border-right: 4px solid black;    border-radius: 0px 32px 32px 0px;}
+#daily_deal {
+    height: 256px;
+    background-image: linear-gradient(135deg, green 33%, green 33%,white 33%, white 66%, red 66%, red 100%);
+    margin-left: 20em;
+    margin-right: 20em;
+    margin-top: 1em;
+    border: 4px solid black;
+    border-radius: 40px 0px 40px 0px;}
+#daily_deal img{
+    float: right;
+    width: 84px;
+    height: 128px;
+    margin-top: -1em;
+    margin-right: 2em;}
+#daily_deal h2{
+    text-align: center;
+    color: red;
+    -webkit-text-stroke: 1px black;
+    font-family: bevan, serif;
+    font-size: 40pt;
+    margin: 0em;}
+#daily_deal h3{
+    color: white;
+    -webkit-text-stroke: 1px black;
+    font-size: 20pt;
+    font-family: bevan, serif;
+    margin: 0em;
+    margin-left: 2em;}
+#daily_deal p {    
+    color: black;
+    font-family: bevan, serif;
+    margin-left: 2em;
+    margin-top: 0em;
+    margin-bottom: 0em;}
+#daily_deal #dealprice {
+    color: green;
+    -webkit-text-stroke: 2px black;
+    margin: 0em;
+    text-align: center;
+    font-size: 40pt;
+    font-style: oblique;}
+#thursday_event {
+    height: 256px;
+    color: white;
+    background-color: rgb(0, 0, 0); 
+    margin-left: 20em;
+    margin-right: 20em;
+    border: 4px solid white;
+    border-radius: 5px;}
+#thursday_event h2{
+    font-family: Notable, sans-serif;
+    font-size: xx-large;
+    text-align: left;
+    margin: 0em;
+    margin-left: 2em;}
+#thursday_event p{
+    text-align: center;
+    font-size: 20pt;
+    margin: 0em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif}
+#thursday_event img{
+    height: 128px;
+    width: 128px;
+    float: right;
+    margin-top: 0em;
+    margin-right: 2em;}
+#thursday_event #bandname {
+    font-size: 50pt;}
+footer p{
+    text-align: right;
+    margin-right: 3em;
+    background-color: white;}
